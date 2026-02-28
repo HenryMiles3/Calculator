@@ -1,0 +1,31 @@
+.gameBody {
+    -webkit-text-fill-color: green;
+    display: flex;
+    height: 100%;
+    width: 30%;
+    align-items: center;
+    justify-content: center;
+    background-color: aqua;
+    text-align: center;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Centers horizontally */
+  align-items: center;     /* Centers vertically */
+  min-height: 100vh;       /* Ensures body is full screen height */
+  background-color: #efddab;
+}
+
+.clickItem {
+    -webkit-text-fill-color: blue;
+}
+
+.dot {
+  height: 25px;
+  width: 25px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+}
